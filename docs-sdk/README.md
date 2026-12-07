@@ -44,13 +44,13 @@ docs-sdk/
 | [SHx Trustline](phase-2/shx-trustline/README.md) | Self-authorized (no funding source); why it cannot be end-to-end tested on Testnet (`op_no_issuer`) | ✅ Done |
 | [Balance Queries](https://github.com/nemorixgroup/Stronghold-Knowledge-Base/blob/main/docs-sdk/phase-2/balance-queries/README.md) | Why `ShxBalance` is separate from `ShxWallet`, why no trustline returns `'0'` instead of throwing, why matching requires asset code + issuer together | ✅ Done |
 | [SHx Payment](https://github.com/nemorixgroup/Stronghold-Knowledge-Base/blob/main/docs-sdk/phase-2/shx-payment/README.md) | Payment integration; `ShxPayment.send` | ✅ Done |
-| Path Payment | Cross-asset SHx conversion | 🔄 Next |
+| [Path Payment](https://github.com/nemorixgroup/Stronghold-Knowledge-Base/blob/main/docs-sdk/phase-2/shx-path-payment/README.md) | Cross-asset SHx conversion | ✅ Done |
 
 ## Phase 3 - Governance (Voting)
 
 | Feature | Description | Status |
 |---|---|---|
-| ManageData Voting Format | Already implemented in the Phase 1 scaffold | ⏳ Pending write-up |
+| ManageData Voting Format | Already implemented in the Phase 1 scaffold | 🔄 Next |
 | Vote Reading | Decoding an account's current vote from Horizon | ⏳ Pending |
 
 ## Phase 4 - Escrow Contract Client
